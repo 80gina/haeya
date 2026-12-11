@@ -102,3 +102,5 @@ const start = async () => {
 };
 
 start();
+
+document.querySelector("#steps").innerHTML = applySteps();

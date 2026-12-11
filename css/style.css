@@ -198,6 +198,16 @@ h3 { font-size: 1.15rem; margin-bottom: var(--space-s); }
 .themes { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; padding-top: 0.6rem; }
 .themes span { font-size: 0.8rem; font-weight: 700; color: var(--muted); margin-right: 0.25rem; }
 .themes .filter { font-size: 0.8rem; padding: 0.2rem 0.7rem; }
+.themes .themes__big { margin-left: auto; font-weight: 700; }
+:root[data-big] { font-size: 120%; }
+
+/* 신청 진행 순서 */
+.steps { margin-top: var(--space-l); }
+.steps ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: var(--space-s); counter-reset: step; margin-top: var(--space-s); padding: 0; }
+.steps li { counter-increment: step; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: var(--space-s); }
+.steps li::before { content: counter(step); display: grid; place-items: center; width: 1.8rem; height: 1.8rem; border-radius: 50%; background: var(--accent); color: var(--on-accent); font-weight: 700; margin-bottom: 0.4rem; }
+.steps b { display: block; }
+.steps span { display: block; font-size: 0.9rem; color: var(--muted); }
 
 :root[data-theme="nature"] { --bg: #f7f6ef; --bg-tint: #e9ede0; --card: #fffdf3; --text: #263d32; --muted: #56665a; --line: #d3d8c6; --accent: #244d3f; --on-accent: #fffdf3; --radius: 6px; }
 [data-theme="nature"] h1, [data-theme="nature"] h2 { font-family: "Nanum Myeongjo", "Batang", Georgia, serif; }

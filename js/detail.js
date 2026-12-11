@@ -30,7 +30,8 @@ const show = async () => {
     const apply = isClass ? `
       <dl class="facts">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${escapeHtml(v)}</dd></div>`).join("")}</dl>
       <div class="actions">${state.closed ? "<p><b>신청이 마감된 수업입니다.</b></p>"
-        : `<a class="button" data-form="수업 신청" data-course="${escapeHtml(item.title)}" href="mailto:yellow_mug@naver.com?subject=${subject}&body=${mailBody}">✉ 이 수업 신청하기</a>`}</div>` : "";
+        : `<a class="button" data-form="수업 신청" data-course="${escapeHtml(item.title)}" href="mailto:yellow_mug@naver.com?subject=${subject}&body=${mailBody}">✉ 이 수업 신청하기</a>`}</div>
+      ${state.closed ? "" : applySteps()}` : "";
     box.innerHTML = `
       <p class="eyebrow">${escapeHtml(meta)}</p>
       <h1>${escapeHtml(item.title)}</h1>

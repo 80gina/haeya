@@ -98,3 +98,12 @@ const workCard = (item) => `
     ${item.summary ? `<p class="muted">${escapeHtml(item.summary)}</p>` : ""}
     ${tagList(item).length ? `<p class="work__tags">${tagList(item).map((t) => `#${escapeHtml(t)}`).join(" ")}</p>` : ""}
   </li>`;
+
+const APPLY_STEPS = [
+  ["신청", "신청서를 보내 주세요."],
+  ["확인 연락", "남겨 주신 연락처로 연락드려요."],
+  ["일정·비용 정하기", "날짜, 장소, 수강료를 함께 정해요."],
+  ["수업", "정한 날에 만나요."],
+];
+const applySteps = () => `<section class="steps"><h2>신청하면 이렇게 진행돼요</h2><ol>${APPLY_STEPS
+  .map(([name, text]) => `<li><b>${name}</b><span>${text}</span></li>`).join("")}</ol></section>`;
