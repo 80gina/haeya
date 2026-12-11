@@ -1,0 +1,10 @@
+data/admin.json
+data/drafts/
+data/*.tmp
+__pycache__/
+# 관리자 도구는 내 컴퓨터에서만 씁니다
+admin.html
+admin.py
+js/admin.js
+css/admin.css
+관리자.bat

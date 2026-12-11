@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>수업 신청 | 해야의 작업실</title>
+  <meta name="description" content="환경·생태·AI/SW 수업을 달력과 목록에서 골라 신청하세요. 강사 김진아.">
+  <link rel="icon" href="images/icon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+  <script src="js/config.js" defer></script>
+  <script src="js/forms.js" defer></script>
+  <script src="js/content.js" defer></script>
+  <script src="js/classes.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="wrap header__in">
+      <a class="logo" href="index.html"><b>해야</b>의 작업실</a>
+      <nav aria-label="주 메뉴">
+        <a href="classes.html" aria-current="page">수업 신청</a>
+        <a href="index.html#works">작품</a>
+        <a href="index.html#profile">강사 소개</a>
+        <a href="index.html#career">경력·자격</a>
+        <a href="index.html#contact">문의</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap classes">
+    <h1>수업 신청</h1>
+    <p class="muted">환경·생태·AI/SW 수업을 달력과 목록으로 봐요.</p>
+
+    <section class="calendar" aria-label="수업 달력">
+      <div class="calendar__head">
+        <button type="button" class="filter" id="prev">‹ 이전 달</button>
+        <h2 id="month"></h2>
+        <button type="button" class="filter" id="next">다음 달 ›</button>
+      </div>
+      <table>
+        <thead><tr><th>일</th><th>월</th><th>화</th><th>수</th><th>목</th><th>금</th><th>토</th></tr></thead>
+        <tbody id="days"></tbody>
+      </table>
+      <p class="muted small">달력의 날짜는 신청이 끝나는 날이에요. 날짜를 누르면 아래 목록이 그날 수업으로 바뀌어요.</p>
+    </section>
+
+    <h2 id="list-title">전체 수업</h2>
+    <div class="filters" id="topics" role="group" aria-label="분야로 골라 보기"></div>
+    <div class="filters" id="targets" role="group" aria-label="대상으로 골라 보기"></div>
+    <ul class="class-list" id="list"><li class="muted">불러오는 중…</li></ul>
+
+    <section class="request">
+      <h2>원하는 수업이 없나요?</h2>
+      <p class="muted">대상, 인원, 날짜, 장소를 알려 주시면 맞춤으로 설계합니다.</p>
+      <a class="button" data-form="맞춤 수업 문의" href="mailto:yellow_mug@naver.com?subject=%5B%EB%A7%9E%EC%B6%A4%20%EC%88%98%EC%97%85%20%EB%AC%B8%EC%9D%98%5D">✉ 맞춤 수업 문의하기</a>
+    </section>
+  </main>
+  <footer class="wrap footer">© 2026 김진아 · 해야의 작업실</footer>
+</body>
+</html>
